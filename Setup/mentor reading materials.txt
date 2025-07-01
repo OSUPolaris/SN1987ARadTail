@@ -1,0 +1,4 @@
+The reference for the lightcurve is https://ui.adsabs.harvard.edu/abs/1988AJ.....95...63H/abstract
+
+The physical lightcurve model for SN1987A can be found at https://iopscience.iop.org/article/10.1088/0004-637X/792/1/10/pdf
+
